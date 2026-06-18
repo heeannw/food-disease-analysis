@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Raw health datasets are intentionally excluded
+data/
+*.xpt
+*.sav
+*.sas7bdat
+
